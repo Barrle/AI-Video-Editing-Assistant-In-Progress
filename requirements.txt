@@ -1,0 +1,14 @@
+# ============================================================================
+# AI Video Editing Assistant (In Progress) - Dependencies
+# ============================================================================
+# Required Ollama Model (NOT installed via pip):
+#   Model: qwen2.5:3b
+#   Pull it with:  ollama pull qwen2.5:3b
+#   Start server:  ollama serve
+# ============================================================================
+
+PySide6
+ollama
+opencv-python
+torch
+ultralytics
